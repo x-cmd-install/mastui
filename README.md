@@ -48,12 +48,12 @@ Total: **10,500** lines of code across **58** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 1 | 1 | 1 | 1 | 1 | 3 |
-| last180d | 2026-06-03 | 6 | 2 | 1 | 2 | 1 | 59 |
-| 360d | 2025-12-05 | 12 | 2 | 1 | 6 | 2 | 92 |
-| last720d | 2024-12-10 | 27 | 3 | 1 | 16 | 2 | 241 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 1 | 1 | 1 | 1 | 0 | 3 |
+| last180d | 2026-06-04 | 6 | 2 | 1 | 2 | 1 | 59 |
+| 360d | 2025-12-06 | 11 | 2 | 1 | 6 | 2 | 92 |
+| last720d | 2024-12-11 | 27 | 3 | 1 | 16 | 2 | 241 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for mastui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:14Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:38:55Z._
