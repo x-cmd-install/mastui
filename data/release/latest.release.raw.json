@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 43346576,
       "digest": "sha256:f2d5ecd9a1369ff9be7e7207c30275c4aa301d7f6581c31582fb414a3b8eec04",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-09-03T08:04:06Z",
       "updated_at": "2026-09-03T08:04:08Z",
       "browser_download_url": "https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 44469216,
       "digest": "sha256:beca0cdb4369a42f12737689b1bc8d87f28ca262145c0ca9a5915f07111c6d97",
-      "download_count": 114,
+      "download_count": 115,
       "created_at": "2026-09-03T08:04:06Z",
       "updated_at": "2026-09-03T08:04:08Z",
       "browser_download_url": "https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-1-x86_64.pkg.tar.zst"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 44171432,
       "digest": "sha256:7ceb65e1047bcd8f47236bc66958eaadd1f67a67234067f6c796c78314fce916",
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2026-09-03T08:04:06Z",
       "updated_at": "2026-09-03T08:04:08Z",
       "browser_download_url": "https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui_1.14.2_amd64.deb"
