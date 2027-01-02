@@ -14,14 +14,14 @@ x install mastui
 
 ## Code insight
 
-Total: **10,500** lines of code across **58** files in the top 5 languages.
+Total: **12,477** lines of code across **61** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 9,322 | 228 | 1,543 | 52 |
-| Css | 939 | 3 | 173 | 1 |
+| Python | 11,202 | 246 | 1,740 | 55 |
+| Css | 1,035 | 3 | 191 | 1 |
 | RPMSpecfile | 112 | 4 | 14 | 2 |
-| Nix | 75 | 1 | 7 | 2 |
+| Nix | 76 | 0 | 7 | 2 |
 | Toml | 29 | 0 | 4 | 1 |
 
 ## Source
@@ -32,9 +32,9 @@ Total: **10,500** lines of code across **58** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.14.2` (2026-09-03)
-- **Last commit**: 2026-10-02
-- **Assets in release**: 10
+- **Latest**: `v1.15.0` (2027-01-01)
+- **Last commit**: 2027-01-01
+- **Assets in release**: 11
 
 ## Popularity
 
@@ -42,33 +42,34 @@ Total: **10,500** lines of code across **58** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 3 · **Open PRs**: 1 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 241
+- **Releases**: 28 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-07-05 | 5 | 2 | 1 | 1 | 2 | 54 |
-| 360d | 2026-01-06 | 10 | 2 | 1 | 6 | 3 | 92 |
-| last720d | 2025-01-11 | 27 | 3 | 1 | 16 | 3 | 241 |
+| 30d | 2026-12-03 | 1 | 0 | 0 | 0 | 1 | 4 |
+| last60d | 2026-11-03 | 1 | 0 | 0 | 0 | 1 | 4 |
+| 90d | 2026-10-04 | 1 | 1 | 0 | 0 | 1 | 5 |
+| last180d | 2026-07-06 | 6 | 3 | 0 | 1 | 2 | 59 |
+| 360d | 2026-01-07 | 11 | 3 | 0 | 6 | 3 | 97 |
+| last720d | 2025-01-12 | 28 | 4 | 0 | 16 | 3 | 247 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [mastui](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui) | 41.3 MiB | `other` |
-| [mastui-1.14.2-1-x86_64.pkg.tar.zst](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-1-x86_64.pkg.tar.zst) | 42.4 MiB | `other` |
-| [mastui-1.14.2-1.x86_64.rpm](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-1.x86_64.rpm) | 42.3 MiB | `runtime/rpm/x86_64` |
-| [mastui-1.14.2-py3-none-any.whl](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-py3-none-any.whl) | 104.7 KiB | `other` |
-| [mastui-1.14.2-windows-x86_64.zip](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-windows-x86_64.zip) | 28.1 MiB | `native/win/x64` |
-| [mastui-1.14.2-x86_64.AppImage](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-x86_64.AppImage) | 43.2 MiB | `other` |
-| [mastui-1.14.2.tar.gz](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2.tar.gz) | 87.5 KiB | `native/unknown` |
-| [mastui.exe](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui.exe) | 28.4 MiB | `other` |
-| [mastui_1.14.2_amd64.deb](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui_1.14.2_amd64.deb) | 42.1 MiB | `runtime/deb/amd64` |
-| [SHA256SUMS.txt](https://github.com/kimusan/mastui/releases/download/v1.14.2/SHA256SUMS.txt) | 813 B | `other` |
+| [mastui](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui) | 42.8 MiB | `other` |
+| [mastui-1.15.0-1-x86_64.pkg.tar.zst](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-1-x86_64.pkg.tar.zst) | 43.9 MiB | `other` |
+| [mastui-1.15.0-1.x86_64.rpm](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-1.x86_64.rpm) | 43.6 MiB | `runtime/rpm/x86_64` |
+| [mastui-1.15.0-py3-none-any.whl](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-py3-none-any.whl) | 115.2 KiB | `other` |
+| [mastui-1.15.0-windows-x86_64.zip](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-windows-x86_64.zip) | 28.2 MiB | `native/win/x64` |
+| [mastui-1.15.0-x86_64.AppImage](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-x86_64.AppImage) | 44.7 MiB | `other` |
+| [mastui-1.15.0-x86_64.AppImage.zsync](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-x86_64.AppImage.zsync) | 156.6 KiB | `other` |
+| [mastui-1.15.0.tar.gz](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0.tar.gz) | 97.9 KiB | `native/unknown` |
+| [mastui.exe](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui.exe) | 28.4 MiB | `other` |
+| [mastui_1.15.0_amd64.deb](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui_1.15.0_amd64.deb) | 43.6 MiB | `runtime/deb/amd64` |
+| [SHA256SUMS.txt](https://github.com/kimusan/mastui/releases/download/v1.15.0/SHA256SUMS.txt) | 915 B | `other` |
 
 ## Improve this data
 
@@ -79,4 +80,4 @@ Install metadata for mastui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:05:59Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:37:12Z._

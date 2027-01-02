@@ -14,14 +14,14 @@ x install mastui
 
 ## 代码洞察
 
-合计: **10,500** 行代码（覆盖前 5 种语言、共 **58** 个文件）。
+合计: **12,477** 行代码（覆盖前 5 种语言、共 **61** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 9,322 | 228 | 1,543 | 52 |
-| Css | 939 | 3 | 173 | 1 |
+| Python | 11,202 | 246 | 1,740 | 55 |
+| Css | 1,035 | 3 | 191 | 1 |
 | RPMSpecfile | 112 | 4 | 14 | 2 |
-| Nix | 75 | 1 | 7 | 2 |
+| Nix | 76 | 0 | 7 | 2 |
 | Toml | 29 | 0 | 4 | 1 |
 
 ## 源代码
@@ -32,9 +32,9 @@ x install mastui
 
 ## 发布
 
-- **最新版本**: `v1.14.2` (2026-09-03)
-- **最近提交**: 2026-10-02
-- **Release 含资产**: 10 个
+- **最新版本**: `v1.15.0` (2027-01-01)
+- **最近提交**: 2027-01-01
+- **Release 含资产**: 11 个
 
 ## 流行度
 
@@ -42,33 +42,34 @@ x install mastui
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 3 · **开放 PR**: 1 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 241
+- **发布数**: 28 · **已合并 PR**: 4 · **开放 PR**: 0 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 247
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-07-05 | 5 | 2 | 1 | 1 | 2 | 54 |
-| 360d | 2026-01-06 | 10 | 2 | 1 | 6 | 3 | 92 |
-| last720d | 2025-01-11 | 27 | 3 | 1 | 16 | 3 | 241 |
+| 30d | 2026-12-03 | 1 | 0 | 0 | 0 | 1 | 4 |
+| last60d | 2026-11-03 | 1 | 0 | 0 | 0 | 1 | 4 |
+| 90d | 2026-10-04 | 1 | 1 | 0 | 0 | 1 | 5 |
+| last180d | 2026-07-06 | 6 | 3 | 0 | 1 | 2 | 59 |
+| 360d | 2026-01-07 | 11 | 3 | 0 | 6 | 3 | 97 |
+| last720d | 2025-01-12 | 28 | 4 | 0 | 16 | 3 | 247 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [mastui](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui) | 41.3 MiB | `other` |
-| [mastui-1.14.2-1-x86_64.pkg.tar.zst](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-1-x86_64.pkg.tar.zst) | 42.4 MiB | `other` |
-| [mastui-1.14.2-1.x86_64.rpm](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-1.x86_64.rpm) | 42.3 MiB | `runtime/rpm/x86_64` |
-| [mastui-1.14.2-py3-none-any.whl](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-py3-none-any.whl) | 104.7 KiB | `other` |
-| [mastui-1.14.2-windows-x86_64.zip](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-windows-x86_64.zip) | 28.1 MiB | `native/win/x64` |
-| [mastui-1.14.2-x86_64.AppImage](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2-x86_64.AppImage) | 43.2 MiB | `other` |
-| [mastui-1.14.2.tar.gz](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui-1.14.2.tar.gz) | 87.5 KiB | `native/unknown` |
-| [mastui.exe](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui.exe) | 28.4 MiB | `other` |
-| [mastui_1.14.2_amd64.deb](https://github.com/kimusan/mastui/releases/download/v1.14.2/mastui_1.14.2_amd64.deb) | 42.1 MiB | `runtime/deb/amd64` |
-| [SHA256SUMS.txt](https://github.com/kimusan/mastui/releases/download/v1.14.2/SHA256SUMS.txt) | 813 B | `other` |
+| [mastui](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui) | 42.8 MiB | `other` |
+| [mastui-1.15.0-1-x86_64.pkg.tar.zst](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-1-x86_64.pkg.tar.zst) | 43.9 MiB | `other` |
+| [mastui-1.15.0-1.x86_64.rpm](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-1.x86_64.rpm) | 43.6 MiB | `runtime/rpm/x86_64` |
+| [mastui-1.15.0-py3-none-any.whl](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-py3-none-any.whl) | 115.2 KiB | `other` |
+| [mastui-1.15.0-windows-x86_64.zip](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-windows-x86_64.zip) | 28.2 MiB | `native/win/x64` |
+| [mastui-1.15.0-x86_64.AppImage](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-x86_64.AppImage) | 44.7 MiB | `other` |
+| [mastui-1.15.0-x86_64.AppImage.zsync](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0-x86_64.AppImage.zsync) | 156.6 KiB | `other` |
+| [mastui-1.15.0.tar.gz](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui-1.15.0.tar.gz) | 97.9 KiB | `native/unknown` |
+| [mastui.exe](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui.exe) | 28.4 MiB | `other` |
+| [mastui_1.15.0_amd64.deb](https://github.com/kimusan/mastui/releases/download/v1.15.0/mastui_1.15.0_amd64.deb) | 43.6 MiB | `runtime/deb/amd64` |
+| [SHA256SUMS.txt](https://github.com/kimusan/mastui/releases/download/v1.15.0/SHA256SUMS.txt) | 915 B | `other` |
 
 ## 改进这些数据
 
@@ -79,4 +80,4 @@ mastui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:05:59Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:37:12Z._
