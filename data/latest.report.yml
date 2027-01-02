@@ -2,101 +2,101 @@ about:
   description: "A TUI client for mastodon written in python"
   license: MIT
   homepage: https://mastui.app
-  head: 142f796
+  head: 758a191
   archived: false
-  latestVersion: "v1.14.2"
-  latestRelease: "v1.14.2"
+  latestVersion: "v1.15.0"
+  latestRelease: "v1.15.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:05:51Z
+  collectedAt: 2027-01-02T06:37:04Z
 timeline:
   created: 2025-08-11
-  lastCommit: 2026-10-02
-  lastVersion: 2026-09-03
-  lastRelease: 2026-09-03
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 
 popularity:
   star: 99
   watcher: 3
   fork: 3
-  release: 27
+  release: 28
   contributor: 3
   pullRequest: 5
   issue: 19
 language:
-  Python: 417702
-  CSS: 16771
+  Python: 494848
+  CSS: 18454
   Shell: 1938
-  Nix: 1616
-totalBytes: 438027
+  Nix: 1630
+totalBytes: 516870
 recent:
   last30d:
-    since: 2026-12-02
-    release: 0
+    since: 2026-12-03
+    release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
-    commit: 0
+    commit: 4
   last60d:
-    since: 2026-11-02
-    release: 0
+    since: 2026-11-03
+    release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
-    commit: 0
+    commit: 4
   last90d:
-    since: 2026-10-03
-    release: 0
-    mergedPR: 0
-    openPR: 1
+    since: 2026-10-04
+    release: 1
+    mergedPR: 1
+    openPR: 0
     closedIssue: 0
     openIssue: 1
-    commit: 0
+    commit: 5
   last180d:
-    since: 2026-07-05
-    release: 5
-    mergedPR: 2
-    openPR: 1
+    since: 2026-07-06
+    release: 6
+    mergedPR: 3
+    openPR: 0
     closedIssue: 1
     openIssue: 2
-    commit: 54
+    commit: 59
   last360d:
-    since: 2026-01-06
-    release: 10
-    mergedPR: 2
-    openPR: 1
+    since: 2026-01-07
+    release: 11
+    mergedPR: 3
+    openPR: 0
     closedIssue: 6
     openIssue: 3
-    commit: 92
+    commit: 97
   last720d:
-    since: 2025-01-11
-    release: 27
-    mergedPR: 3
-    openPR: 1
+    since: 2025-01-12
+    release: 28
+    mergedPR: 4
+    openPR: 0
     closedIssue: 16
     openIssue: 3
-    commit: 241
+    commit: 247
 total:
-  release: 27
-  mergedPR: 3
-  openPR: 1
+  release: 28
+  mergedPR: 4
+  openPR: 0
   closedIssue: 16
   openIssue: 3
-  commit: 241
+  commit: 247
 ---
 path: /home/runner/.x-repo/github.com/kimusan/mastui
-collectedAt: 2027-01-01T07:05:52Z
+collectedAt: 2027-01-02T06:37:05Z
 loc:
   Python:
-    code: 9322
-    comments: 228
-    blanks: 1543
-    files: 52
+    code: 11202
+    comments: 246
+    blanks: 1740
+    files: 55
   Css:
-    code: 939
+    code: 1035
     comments: 3
-    blanks: 173
+    blanks: 191
     files: 1
   RPMSpecfile:
     code: 112
@@ -104,8 +104,8 @@ loc:
     blanks: 14
     files: 2
   Nix:
-    code: 75
-    comments: 1
+    code: 76
+    comments: 0
     blanks: 7
     files: 2
   Toml:
@@ -120,15 +120,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 671
-    blanks: 228
+    comments: 679
+    blanks: 231
     files: 6
 total:
-  code: 10556
-  comments: 924
-  blanks: 1984
-  files: 65
+  code: 12533
+  comments: 949
+  blanks: 2202
+  files: 68
 ---
 
 ---
-{"id":381842335,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPb6njM4WwnOf","tag_name":"v1.14.2","target_commitish":"main","name":"v1.14.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-03T08:00:55Z","updated_at":"2026-09-03T08:07:18Z","published_at":"2026-09-03T08:04:09Z","assets":[{"id":542423840,"node_id":"RA_kwDOPb6njM4gVLsg","name":"mastui","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":43346576,"digest":"sha256:f2d5ecd9a1369ff9be7e7207c30275c4aa301d7f6581c31582fb414a3b8eec04","download_count":26,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423842,"node_id":"RA_kwDOPb6njM4gVLsi","name":"mastui-1.14.2-1-x86_64.pkg.tar.zst","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":44469216,"digest":"sha256:beca0cdb4369a42f12737689b1bc8d87f28ca262145c0ca9a5915f07111c6d97","download_count":143,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423847,"node_id":"RA_kwDOPb6njM4gVLsn","name":"mastui-1.14.2-1.x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":44311367,"digest":"sha256:0f4c42e568a307063b8aa81f41b4c4a5e97044cf5231af91faebb20a0e2e1c53","download_count":21,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423843,"node_id":"RA_kwDOPb6njM4gVLsj","name":"mastui-1.14.2-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":107262,"digest":"sha256:7534eb4da44417bb1de6c02f9d696adb8a6db02f23c25f9c62b6172cb39762db","download_count":13,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:06Z"},{"id":542423844,"node_id":"RA_kwDOPb6njM4gVLsk","name":"mastui-1.14.2-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":29508910,"digest":"sha256:7f7865b2e62d17e5ce692fa2b69a5d10facd17d7a55386ff3df2056aa6af0fd7","download_count":26,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:07Z"},{"id":542423837,"node_id":"RA_kwDOPb6njM4gVLsd","name":"mastui-1.14.2-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":45292024,"digest":"sha256:9accb85e462e18f79eeb71851cce75adbc901b60b3548af9fe06acdff9861443","download_count":62,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423834,"node_id":"RA_kwDOPb6njM4gVLsa","name":"mastui-1.14.2.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":89639,"digest":"sha256:1df50fb41bbfa5c8f07028aa94b5f2881b4732b2d6a62d5846f110fdeb38a8d1","download_count":10,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:06Z"},{"id":542423845,"node_id":"RA_kwDOPb6njM4gVLsl","name":"mastui.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdos-program","state":"uploaded","size":29774603,"digest":"sha256:24fa3cc2d2c73c40affce515fb8501f368fddb57df2556b45b24303285dd91b4","download_count":11,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423836,"node_id":"RA_kwDOPb6njM4gVLsc","name":"mastui_1.14.2_amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":44171432,"digest":"sha256:7ceb65e1047bcd8f47236bc66958eaadd1f67a67234067f6c796c78314fce916","download_count":64,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:08Z"},{"id":542423841,"node_id":"RA_kwDOPb6njM4gVLsh","name":"SHA256SUMS.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":813,"digest":"sha256:cfd24e1c5e9436c8738c633ab1adda1cba146335ceaa2a4bbde659ade4dd3bfc","download_count":10,"created_at":"2026-09-03T08:04:06Z","updated_at":"2026-09-03T08:04:06Z"}],"body":"**Important fix for first-time users as the onboarding was broken in 1.14.0 and 1.14.1**\r\n\r\n- fix(version): prioritize pyproject.toml as single source of truth for version detection\r\n- fix(Issue#22): resolve login screen crash and suppress terminal size probe warning\r\n\r\n**Full Changelog**: https://github.com/kimusan/mastui/compare/v1.14.1...v1.14.2"}
+{"id":506763845,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPb6njM4eNJpF","tag_name":"v1.15.0","target_commitish":"main","name":"v1.15.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T18:15:14Z","updated_at":"2027-01-01T18:33:19Z","published_at":"2027-01-01T18:21:14Z","assets":[{"id":985192676,"node_id":"RA_kwDOPb6njM46uNjk","name":"mastui","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":44900000,"digest":"sha256:54c2b5082e04f6ab85eb2e3be525277f5556e78b5ef84481cc4d75c08faa5be2","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:21:00Z"},{"id":985192685,"node_id":"RA_kwDOPb6njM46uNjt","name":"mastui-1.15.0-1-x86_64.pkg.tar.zst","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":45985819,"digest":"sha256:98d6c7c587a17f41f11515e23c4d838a896d945dfa2ef24199a7a720138da2bb","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:21:00Z"},{"id":985192682,"node_id":"RA_kwDOPb6njM46uNjq","name":"mastui-1.15.0-1.x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":45721170,"digest":"sha256:d8077e8147f5b49f80384f942f02c67d4513536833eb64d0ecd8074e5d200b00","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:59Z"},{"id":985192680,"node_id":"RA_kwDOPb6njM46uNjo","name":"mastui-1.15.0-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":117996,"digest":"sha256:b8c988dfa3e7501ce2889f918b767cf5dbd30425d2a88d2945b25aa7f3656620","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:56Z"},{"id":985192679,"node_id":"RA_kwDOPb6njM46uNjn","name":"mastui-1.15.0-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":29546620,"digest":"sha256:0e3d199e5b30ba5c069a014ce36ce02a638f3d17a3ef58d82c6ed010b041fc74","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:21:09Z"},{"id":985192678,"node_id":"RA_kwDOPb6njM46uNjm","name":"mastui-1.15.0-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":46844408,"digest":"sha256:d63fbce46bc03440f6a79a24e5d40734e303f98d0dca3fd082b8185114fc3a51","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:59Z"},{"id":985192683,"node_id":"RA_kwDOPb6njM46uNjr","name":"mastui-1.15.0-x86_64.AppImage.zsync","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":160347,"digest":"sha256:22ab9482dc8f9e85c3d98820938003bb854a571e8481cfd11144820398aa5dc2","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:56Z"},{"id":985192681,"node_id":"RA_kwDOPb6njM46uNjp","name":"mastui-1.15.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":100203,"digest":"sha256:326cb7a89e05da5bd3006682854e8a07d4a8eea12e087987f5009a8db1d069a1","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:56Z"},{"id":985192677,"node_id":"RA_kwDOPb6njM46uNjl","name":"mastui.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdos-program","state":"uploaded","size":29811268,"digest":"sha256:12da21e15583fcba699a19a2287a2fa71d73dc3f82a24f863fd8242587a72d61","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:21:13Z"},{"id":985192675,"node_id":"RA_kwDOPb6njM46uNjj","name":"mastui_1.15.0_amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":45712938,"digest":"sha256:39c7edff4ee8724bc53a47c8376130fa4ad83844d5bd52ec272a092ecb39a3cc","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:59Z"},{"id":985192674,"node_id":"RA_kwDOPb6njM46uNji","name":"SHA256SUMS.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":915,"digest":"sha256:2bf8a3d36e5fd62e77901386ca9a51d48c818939411c939d1d56ee7c514c9fd5","download_count":1,"created_at":"2027-01-01T18:20:56Z","updated_at":"2027-01-01T18:20:56Z"}],"body":"# Mastui v1.15.0 — New Year, New Timelines (and Everything In Its Right Place)\n\nHappy New Year! While everyone else is still recovering from last night's confetti and broken resolutions, Mastui is starting 2027 organized, sober, and looking across the entire Fediverse.\n\nIf your New Year's resolution was *\"keep my timelines tidy and stop doomscrolling only one server,\"* v1.15.0 has your back.\n\n---\n\n## What's New\n\n### Remote Public Timelines ([#26](https://github.com/kimusan/mastui/issues/26))\nWhy limit yourself to one neighborhood when you can people-watch across the Fediverse?\n- Add and verify public timelines (**Local** or **Federated**) from up to **5** remote Mastodon servers right under **Options -> Remote Timelines**.\n- Toggle them on and off under **Timeline Visibility** and tune per-server intervals under **Auto-Refresh**.\n- **Full interactions without the identity crisis:** Liking, boosting, replying, voting in polls, viewing threads, and opening profiles on remote posts automatically resolve via your home instance — no cross-server ID mixups.\n\n### Persistent Timeline Ordering\nFinally put your columns exactly where your muscle memory expects them:\n- Reorder both built-in and remote timelines under **Options -> Timeline Order** (or reset to defaults anytime).\n- Feeling spontaneous? Use **`[`** and **`]`** directly on the focused timeline column to slide it left or right on the fly — your layout is saved automatically (and even toggling DMs with `m` remembers its spot).\n\n---\n\n## Fixes & Behind-the-Scenes Polish\n\n- **Graceful Theme Hangover Cure:** Configuring an unknown or uninstalled theme (like a missing plugin theme) no longer crashes Mastui on startup or profile switch — it safely falls back to `textual-dark` with a polite warning instead of ruining your morning.\n- **Squeaky-Clean Security Sweep:** Resolved all **109 Bandit code-scanning alerts** across the codebase and tightened CI checks.\n- **Packaging & Nix Upgrades:** Updated Nix flake compatibility ([#25](https://github.com/kimusan/mastui/pull/25)), added automated Nix CI checks, and embedded AppImageUpdate metadata with `.zsync` delta support.\n\n---\n\nHere's to a clean terminal, fast timelines, and zero unhandled exceptions in 2027. Cheers!\n"}
